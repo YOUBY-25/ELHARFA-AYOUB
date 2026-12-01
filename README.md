@@ -30,8 +30,9 @@ To become a skilled Full-Stack Software Engineer and continuously grow as a deve
 
 I'm always interested in connecting with developers, collaborating on interesting projects, and exploring new opportunities.
 
-- 💼 LinkedIn: [](https://www.linkedin.com/in/elharfa-ayoub/)]
-- 📧 Email: elharfa.ayoub@gmail.com
-- 💻 GitHub: [My Projects](https://github.com/YOUBY-25)
+- 💼 **LinkedIn:** [Connect with me](https://www.linkedin.com/in/elharfa-ayoub/)
+- 💻 **GitHub:** [Explore my projects](https://github.com/YOUBY-25)
+- 📧 **Email:** elharfa.ayoub@gmail.com
+
 
 **Open to:** Software Development Opportunities · Internships · Collaborations
