@@ -25,3 +25,13 @@ A full-stack project built around PostgreSQL, with plans to develop the backend 
 ## 🎯 My Goal
 
 To become a skilled Full-Stack Software Engineer and continuously grow as a developer.
+
+## 🤝 Let's Connect!
+
+I'm always interested in connecting with developers, collaborating on interesting projects, and exploring new opportunities.
+
+- 💼 LinkedIn: [[Your LinkedIn URL](https://www.linkedin.com/in/elharfa-ayoub/)]
+- 📧 Email: elharfa.ayoub@gmail.com
+- 💻 GitHub: [My Projects](https://github.com/YOUBY-25)
+
+**Open to:** Software Development Opportunities · Internships · Collaborations
